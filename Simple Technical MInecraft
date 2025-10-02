@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Técnico - Guía de Granjas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #f5f5f5;
+        }
+
+        header {
+            background-image: url('https://wallpapercave.com/wp/wp4721651.jpg');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: #fff;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #00ff88;
+        }
+
+        .granja {
+            background-color: #2e2e2e;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #00ff88;
+        }
+
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        a {
+            color: #00ffaa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Minecraft Técnico: Guía de Granjas y Automatización</h1>
+    </header>
+
+    <section>
+        <h2>🔧 Introducción</h2>
+        <p>El Minecraft técnico se enfoca en explotar al máximo las mecánicas del juego, usando redstone, inteligencia artificial de mobs, y otras lógicas internas para crear sistemas automáticos y eficientes.</p>
+    </section>
+
+    <section>
+        <h2>🏭 Tipos de Granjas</h2>
+
+        <div class="granja">
+            <h3>Granja de Hierro</h3>
+            <p>Utiliza aldeanos y gólems para generar hierro de forma automática. Ideal para conseguir grandes cantidades sin minería.</p>
+        </div>
+
+        <div class="granja">
+            <h3>Granja de Oro</h3>
+            <p>Ubicada en el Nether, se basa en zombified piglins y portales. Produce oro, carne podrida y experiencia.</p>
+        </div>
+
+        <div class="granja">
+            <h3>Granja de Mobs</h3>
+            <p>Permite farmear pólvora, huesos, flechas, y más. Se basa en el sistema de aparición y caída controlada de mobs.</p>
+        </div>
+
+        <div class="granja">
+            <h3>Granja de Cultivos</h3>
+            <p>Automatiza el cultivo de trigo, patatas, zanahorias, y caña de azúcar usando aldeanos o mecanismos de redstone.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>⚙️ Mecánicas Técnicas</h2>
+        <ul>
+            <li><strong>Game ticks:</strong> El juego actualiza sus sistemas cada 1/20 segundos. Es clave para sincronizar granjas.</li>
+            <li><strong>Redstone:</strong> Es el "cableado" del juego. Permite crear mecanismos lógicos como relojes, puertas y granjas.</li>
+            <li><strong>Optimización:</strong> Evitar el lag es fundamental. Se recomienda usar pocas entidades y chunks activos.</li>
+        </ul>
+    </section>
+
+    <footer>
+        Página creada por un fan de Minecraft técnico 🧱 | 
+        <a href="https://minecraft.fandom.com/wiki/Mechanics/Redstone" target="_blank">Wiki Redstone</a>
+    </footer>
+</body>
+</html>
